@@ -1,0 +1,27 @@
+.Header {
+    background: blue;
+    width: 1500px;
+    padding: 10px;
+}
+
+.content {
+    margin-left: 25px;
+}
+
+.muted {
+    color: white;
+}
+
+h1 {
+    color: white;
+}
+
+.badge {
+    width: 50px;
+    padding: 1px;
+    background: white;
+    color: blue;
+    border-radius: 10px;
+    font-size: 15px;
+    margin-left: 15px;
+}

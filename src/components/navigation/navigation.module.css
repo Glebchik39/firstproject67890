@@ -1,0 +1,12 @@
+.navigation{
+    display: flex;
+    position: absolute;    
+    background: rgb(228, 226, 226);
+    width: 1440px;
+    padding: 10px;
+}
+
+.link {
+    text-decoration: none;
+    color: rgb(1, 81, 255);
+}

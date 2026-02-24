@@ -1,23 +1,17 @@
-import logo from './logo.svg';
 import './App.css';
-
+import  { ReturnHeader } from './components/Header/Header';
+import Main from './components/Main/Main';
+import { ReturnNavigation } from './components/navigation/navigation';
+import {ReturnCard} from './components/Card/Card'
+import BigCard from './components/BigCard/BigCard';
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <ReturnHeader/>
+      <ReturnNavigation/>
+      <Main word = "Главная область" p = "Макет страницы на React + JSX (без состояния)."/>
+      <ReturnCard/>
+      <BigCard name="Боковая панель" link="Документация" link2="Быстрый старт" link3="О проекте" />
     </div>
   );
 }

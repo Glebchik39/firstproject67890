@@ -1,0 +1,16 @@
+.Card {
+    /* position: absolute; */
+    margin-top: 200px;
+    border: 1px solid grey;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.container_card {
+    position: absolute;
+    margin-left: 28px;
+    display: flex;
+    justify-content: flex-start;
+    width: 1000px;
+    
+}
